@@ -73,6 +73,9 @@ KaTeX CSS and its fonts are bundled into the build — no CDN, no runtime fetch.
 
 ## Deploying
 
+**Going live on `libernet.xyz`? Follow [LAUNCH.md](LAUNCH.md)** — it covers the Framer
+handover, DNS, and the base-path gotcha in order.
+
 `next.config.ts` sets `output: "export"`, so `npm run build` produces a fully static `./out`
 that any host can serve.
 
