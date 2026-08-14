@@ -1,5 +1,7 @@
 import Link from "next/link";
 
+import logo from "./logo.png";
+
 export const CONTACT = "mailto:alr@libernet.xyz";
 export const GITHUB = "https://github.com/libernet-xyz";
 export const STARKOM = "https://starkom.io";
@@ -15,12 +17,12 @@ export const pillGradient =
 export const gradText =
   "from-lb-accent to-lb-violet bg-gradient-to-r bg-clip-text text-transparent";
 
-/** The Libernet mark, served from /public so it stays a single asset. */
+/** The Libernet mark. Imported so Next resolves the URL under any basePath. */
 export function LogoMark({ className = "" }: { className?: string }) {
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src="/logo.png"
+      src={logo.src}
       alt=""
       aria-hidden="true"
       className={`shrink-0 object-contain ${className}`}

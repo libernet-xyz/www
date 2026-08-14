@@ -19,7 +19,6 @@ export const metadata: Metadata = {
   title: "Libernet — The Next Gen Internet",
   description:
     "We are designing a new Internet from the ground up. Libernet is the Web3 the way it should always have been.",
-  icons: { icon: "/favicon.png" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
