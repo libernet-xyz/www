@@ -9,6 +9,13 @@ export const metadata: Metadata = {
   description: "Updates and articles from the Libernet team.",
 };
 
+/** Local images are site-relative, so they need the basePath when set. */
+const withBase = (src: string) =>
+  src.startsWith("/") ? `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${src}` : src;
+
+/** Treat site-local images as marks/logos rather than photographic covers. */
+const isMark = (src: string) => src.startsWith("/");
+
 export default function BlogIndex() {
   const posts = getAllPosts();
 
@@ -42,16 +49,25 @@ export default function BlogIndex() {
                 href={`/blog/${post.slug}`}
                 className="group flex flex-col overflow-hidden rounded-[18px] border border-black/8 bg-white no-underline transition-all duration-300 hover:-translate-y-1.5 hover:border-[rgba(124,92,255,0.32)] hover:shadow-[0_22px_46px_rgba(124,92,255,0.14)]"
               >
-                {post.image ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img
-                    src={post.image}
-                    alt=""
-                    className="aspect-[16/9] w-full object-cover"
-                  />
-                ) : (
-                  <div className="aspect-[16/9] w-full bg-[radial-gradient(120%_140%_at_20%_0%,rgba(124,92,255,0.22),transparent_60%),radial-gradient(110%_130%_at_90%_100%,rgba(59,110,246,0.22),transparent_58%),#EEF1F8]" />
-                )}
+                <div className="aspect-[16/9] w-full bg-[radial-gradient(120%_140%_at_20%_0%,rgba(124,92,255,0.22),transparent_60%),radial-gradient(110%_130%_at_90%_100%,rgba(59,110,246,0.22),transparent_58%),#EEF1F8]">
+                  {post.image &&
+                    (isMark(post.image) ? (
+                      // A logo or icon: centre it rather than cropping.
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img
+                        src={withBase(post.image)}
+                        alt=""
+                        className="h-full w-full object-contain p-10"
+                      />
+                    ) : (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img
+                        src={post.image}
+                        alt=""
+                        className="h-full w-full object-cover"
+                      />
+                    ))}
+                </div>
                 <div className="flex flex-1 flex-col p-6">
                   <time className="mb-2 text-[0.74rem] text-black/40">
                     {formatDate(post.date)}

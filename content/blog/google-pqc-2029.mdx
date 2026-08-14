@@ -1,0 +1,31 @@
+---
+title: "Google Sets a 2029 Deadline for Post-Quantum Cryptography"
+slug: "google-pqc-2029"
+date: "2026-08-14"
+desc: "Google has put a date on the post-quantum migration. Here is what was announced, and what it means for a network built quantum-resistant from the start."
+image: "/logo.png"
+---
+
+## What was announced
+
+On 25 March 2026, Google published [_Quantum frontiers may be closer than they appear_](https://blog.google/innovation-and-ai/technology/safety-security/cryptography-migration-timeline/), committing to a timeline for post-quantum cryptography migration:
+
+> We're setting a timeline for post-quantum cryptography migration to 2029.
+
+Alongside the date, Google outlined concrete steps already underway: ML-DSA digital signature protection landing in Android 17, post-quantum support in Chrome, and cloud-based PQC offerings, all following NIST standards. Google also adjusted its threat model to prioritise authentication services and digital signature migration ahead of the arrival of cryptographically relevant quantum computers.
+
+## Why it matters
+
+The significance is not the specific year. It is that an organisation operating at Google's scale has moved the post-quantum migration out of research and into an engineering schedule with a deadline attached.
+
+Elliptic-curve cryptography secures the overwhelming majority of systems in production today, including nearly every blockchain. Its security rests on the discrete logarithm problem, which Shor's algorithm solves efficiently on a sufficiently powerful quantum computer. This is not a weakness that degrades gradually; it fails completely once the capability exists.
+
+Migration is also not a patch. The elliptic-curve assumption is structural, so systems that depend on it have to be rebuilt rather than reconfigured. That is precisely why a multi-year timeline is required.
+
+## Where Libernet stands
+
+Libernet has no migration to schedule.
+
+Its cryptographic backbone is [Starkom](https://starkom.io), a quantum-resistant, natively recursive zkSTARK engine built in-house. Starkom's security rests only on the one-way property of cryptographic hash functions, with no elliptic-curve assumptions and no trusted setup. The only known quantum attack against a hash function is Grover's algorithm, which is mitigated by increasing the hash output length — a parameter change, not a rebuild.
+
+A new Internet cannot be built on cryptography with an expiry date. That decision has to be made at the foundation, and for Libernet it already has been.
