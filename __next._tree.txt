@@ -2,4 +2,4 @@
 :HL["/libernet-xyz-site/_next/static/media/83afe278b6a6bb3c-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/libernet-xyz-site/_next/static/media/b968e119da27a555.p.0tqn0xg2a601_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/libernet-xyz-site/_next/static/media/logo.2oto1z_fdaq5h.png","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"IPTKEdFuGigbZAQH9VIYw"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"SEpV7nTt8IdyuKXdivayW"}
