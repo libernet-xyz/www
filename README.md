@@ -90,13 +90,3 @@ works here; it is not committed yet so the deployment target can be chosen first
 ⚠️ **`libernet.xyz` currently runs on Framer.** Disconnect the domain from the Framer project
 before repointing DNS, and decide what happens to the existing Framer CMS blog — this repo
 replaces it, so posts need copying across (see above).
-
-## Before launch
-
-- [ ] **The "Quantum Threat" section is unreviewed copy.** Everything else comes from the
-      current libernet.xyz; that section was written for this page and needs the same CTO
-      review the Starkom copy had.
-- [ ] Confirm "All the code lives on GitHub" is accurate for Libernet itself (it is confirmed
-      for Starkom).
-- [ ] Copy is British English with no contractions, which differs from the current live site
-      (it mixes "Decentralization" and "Decentralisation").
