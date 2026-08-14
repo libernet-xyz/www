@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lb-white: #ffffff;
+  --color-lb-soft: #f6f7fb;
+  --color-lb-soft-2: #eef1f8;
+  --color-lb-ink: #14161a;
+  --color-lb-dark: #0b0b10;
+  --color-lb-accent: #3b6ef6;
+  --color-lb-violet: #7c5cff;
+  --color-lb-red: #e5484d;
+
+  --font-display: var(--font-stack-sans-headline), var(--font-inter), sans-serif;
+  --font-sans: var(--font-inter), sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* KaTeX blocks can overflow on narrow screens; let them scroll instead. */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
